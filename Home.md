@@ -1,14 +1,14 @@
-# 👋 Welcome to Specifai Documentation
+# 👋 Welcome to Specifai Documentation {#welcome}
 
 Specifai is your AI-powered companion for revolutionizing project requirements management! This comprehensive guide will help you master all features of Specifai and transform your SDLC process.
 
 ![Specifai Overview](assets/gif/specifai-overview.gif)
 
-## 📘 What is Specifai?
+## 📘 What is Specifai? {#what-is-specifai}
 
 Specifai is an intelligent requirements management tool that leverages AI to streamline your software development lifecycle. From document generation to user story creation, Specifai helps teams work more efficiently and maintain consistency across projects.
 
-## 🏁 Getting Started
+## 🏁 Getting Started {#getting-started}
 
 New to Specifai? Start here:
 
@@ -19,13 +19,12 @@ New to Specifai? Start here:
 - [Workspace Setup](getting-started.md#workspace-setup)
 - [Basic Navigation](getting-started.md#basic-navigation)
 
+## 🚀 Core Features {#core-features}
 
-## 🚀 Core Features
-
-### 🤖 AI-Powered Document Generation
+### 🤖 AI-Powered Document Generation {#ai-powered-document-generation}
 Effortlessly create detailed SDLC documentation with intelligent assistance.
 
-### 💬 Intelligent Chat Interface
+### 💬 Intelligent Chat Interface {#intelligent-chat-interface}
 Get real-time requirement edits and context-specific suggestions.
 
 <div align="center">
@@ -35,7 +34,7 @@ Get real-time requirement edits and context-specific suggestions.
 
 </div>
 
-### 📊 Requirements Management
+### 📊 Requirements Management {#requirements-management}
 Efficiently manage your project requirements with Specifai's robust tools, including:
 - Business Process Visualization
 - User Story Generation
@@ -49,24 +48,24 @@ Efficiently manage your project requirements with Specifai's robust tools, inclu
 
 </div>
 
-## 🔌 Enterprise Solutions
+## 🔌 Enterprise Solutions {#enterprise-solutions}
 
-### MCP Integration
+### MCP Integration {#mcp-integration}
 Specifai leverages powerful MCP Tools including:
 - AWS Bedrock Knowledgebase
 - FileSystem Integration
 - Confluence Integration
 - Custom Server Support
 
-### 🔗 Jira Integration
+### 🔗 Jira Integration {#jira-integration}
 Create and manage epics, stories, and tasks directly in your Jira instance.
 
-### ☁️ AWS Bedrock Knowledge Base
+### ☁️ AWS Bedrock Knowledge Base {#aws-bedrock-kb}
 Enterprise knowledge base integration for enhanced AI suggestions and iterative conversations.
 
-## 🧠 Model Configuration
+## 🧠 Model Configuration {#model-configuration}
 
-### ⚙️ Configuring Preferred AI Models
+### ⚙️ Configuring Preferred AI Models {#configuring-ai-models}
 Choose the AI model that best suits your needs from a variety of providers. Specifai supports:
 * **Azure OpenAI**
     * gpt-4o
@@ -105,39 +104,39 @@ Choose the AI model that best suits your needs from a variety of providers. Spec
 
 </div>
 
-## 📚 Documentation Sections
+## 📚 Documentation Sections {#documentation-sections}
 
-### [🎯 Core Features](core-features.md)
+### [🎯 Core Features](core-features.md) {#core-features-doc}
 - Solution Creation
 - Document Generation
 - Requirements Management
 - User Stories & Tasks
 - Model Configuration
 
-### [🔌 Integrations Setup](integrations-setup.md)
+### [🔌 Integrations Setup](integrations-setup.md) {#integrations-setup}
 - Jira Integration
 - AWS Bedrock KB
 - MCP Configuration
 
-### [⚡ Advanced Features](advanced-features.md)
+### [⚡ Advanced Features](advanced-features.md) {#advanced-features}
 - Application Architecture
 - Solution Creation Workflow
 - User Story Generation Process
 - Security and Safety Measures
 
-### [❓ Troubleshooting & FAQs](troubleshooting.md)
+### [❓ Troubleshooting & FAQs](troubleshooting.md) {#troubleshooting}
 - Common Issues
 - Integration Problems
 - Performance Optimization
 
-## 🔗 Additional Resources
+## 🔗 Additional Resources {#additional-resources}
 
 - [GitHub Repository](https://github.com/presidio-oss/specif-ai)
 - [Release Notes](https://github.com/presidio-oss/specif-ai/releases)
 - [Contributing Guidelines](https://github.com/presidio-oss/specif-ai/blob/main/CONTRIBUTING.md)
 - [License Information](https://github.com/presidio-oss/specif-ai/blob/main/LICENSE)
 
-## 🤝 Support & Community
+## 🤝 Support & Community {#support-community}
 
 Need assistance? We're here to help:
 - 📧 Email: hai-feedback@presidio.com
